@@ -1,6 +1,6 @@
 # Welcome to wirdrei.digital 👋
 
-We create **software** and **educational content** around the topic of "using AI as a tool" and providing a platform for learning how to best use AI for yourself.
+We create **software** and **educational content** around the topic of "using AI as a tool" and providing a platform for learning how to best use AI for yourself. Head over to https://wirdrei.digital for more.
 
 ## What We Do
 
